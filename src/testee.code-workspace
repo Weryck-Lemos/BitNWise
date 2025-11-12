@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../ESP32/testee"
+		},
+		{
+			"name": "BitNWise",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
